@@ -26,7 +26,8 @@ val listaProyectosCIM = listOf(
 @Composable
 fun HomeScreen(
     onNavigateToDetalle: (String) -> Unit,
-    onNavigateToRegistro: () -> Unit
+    onNavigateToRegistro: () -> Unit,
+    onNavigateToCrudApi: () -> Unit
 ) {
     var filtro by remember { mutableStateOf("") }
 
@@ -68,7 +69,7 @@ fun HomeScreen(
             ) {
                 items(
                     items = proyectosFiltrados,
-                    key = { it.id } // Previene recomposiciones pesadas y bloqueos
+                    key = { it.id }
                 ) { proyecto ->
                     Card(
                         onClick = { onNavigateToDetalle(proyecto.id) },
@@ -89,6 +90,15 @@ fun HomeScreen(
                 text = "Solicitar Colaboración / Contacto",
                 onClick = onNavigateToRegistro
             )
+
+            Spacer(modifier = Modifier.height(8.dp))
+
+            OutlinedButton(
+                onClick = onNavigateToCrudApi,
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text("Gestionar Solicitudes en Servidor (CRUD + UF)")
+            }
         }
     }
 }

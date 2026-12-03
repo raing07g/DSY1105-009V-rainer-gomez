@@ -11,6 +11,7 @@ import com.example.my_app.repository.UserPreferencesRepository
 import com.example.my_app.screens.DetalleProyectoScreen
 import com.example.my_app.screens.HomeScreen
 import com.example.my_app.screens.RegistroScreen
+import com.example.my_app.screens.SolicitudesCrudScreen
 import com.example.my_app.viewmodel.RegistroViewModel
 
 @Composable
@@ -32,6 +33,9 @@ fun AppNavHost(repository: UserPreferencesRepository) {
                 },
                 onNavigateToRegistro = {
                     navController.navigate("registro")
+                },
+                onNavigateToCrudApi = {
+                    navController.navigate("crud_api")
                 }
             )
         }
@@ -61,6 +65,12 @@ fun AppNavHost(repository: UserPreferencesRepository) {
                         popUpTo("home") { inclusive = true }
                     }
                 }
+            )
+        }
+
+        composable("crud_api") {
+            SolicitudesCrudScreen(
+                onBack = { navController.popBackStack() }
             )
         }
     }
