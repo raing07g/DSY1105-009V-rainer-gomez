@@ -30,7 +30,7 @@ Aplicación Móvil **CIM UC** (Centro de Innovación en Madera UC) integrada con
 ## 6. Captura del APK Firmado, Keystore (.jks) y Trello
 * **APK Firmado:** `entregables_apk/app-release.apk`
 * **Keystore (.jks):** `entregables_apk/cimuc-release.jks` (Alias: `app_key`)
-* **Tablero Trello:** PEGA_AQUI_EL_LINK_DE_TU_TRELLO
+* **Tablero Trello:**(https://trello.com/invite/b/6b11f88b5aafe3ca7376d613/ATTI84747d00180962064e3319c93e25fa2fCC508355/proyecto-cim-uc-dsy1105)
 
 ![Evidencia APK y JKS](evidencias/apk_jks.png)
 ![Evidencia Trello](evidencias/trello.png)
