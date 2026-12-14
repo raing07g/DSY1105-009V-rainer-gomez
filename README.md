@@ -5,6 +5,7 @@ Aplicación Móvil **CIM UC** (Centro de Innovación en Madera UC) integrada con
 
 ## 2. Integrantes
 * Rainer Gómez
+* Yerone Silva
 * Sección: DSY1105-009V
 
 ## 3. Funcionalidades
